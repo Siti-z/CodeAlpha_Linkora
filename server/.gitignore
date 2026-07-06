@@ -1,0 +1,12 @@
+node_modules/
+.env
+
+# Ignore node_modules in both client and server folders
+node_modules/
+
+# Ignore environment variables
+.env
+.env.local
+
+# Ignore Vite build output
+dist/
